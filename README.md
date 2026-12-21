@@ -67,6 +67,58 @@ recommendations through similarity-based ranking.
 - Enhanced privacy and security
 - User feedback and tool comparisons
 
+
+---
+
+### TrueHire — Skills-First Career Development Platform
+
+**Project Status:** In Development | v0.1 (Practice Assessment MVP)  
+**Initial Version:** December 21, 2026
+
+#### Project Overview
+
+TrueHire is a skills-first career platform designed to help
+students and job seekers assess their technical abilities,
+identify knowledge gaps, and work towards roles aligned
+with their demonstrated skills rather than relying solely
+on academic qualifications.
+
+This new implementation is inspired by my university
+project concept. The first version focuses on programming
+practice and personalized learning recommendations.
+
+#### Key Features (v0.1)
+
+- Beginner assessments in Python, C and C++
+- 21 curated practice questions, with five sampled per assessment
+- Automated scoring and answer explanations
+- Identification of topics that need improvement
+- Rule-based learning resource recommendations
+- Responsive web interface and automated API tests
+
+#### Technologies Used
+
+- Python and FastAPI
+- HTML, CSS and JavaScript
+- Rule-based scoring and recommendations
+- Git and GitHub
+
+#### Project Link
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/TrueHire)
+
+*Currently tested locally; public deployment is planned for a later version.*
+
+#### Future Enhancements
+
+- User registration, authentication and personal dashboards
+- Skill profiles and persistent assessment history
+- Additional skills, difficulty levels and validated AI-generated questions
+- Skill-based job matching and career opportunities
+- Employer profiles and job application workflows
+
+The current practice scores are for learning, not hiring decisions or proof of job readiness.
+
 ---
 
 ## 📌 Areas of Interest
