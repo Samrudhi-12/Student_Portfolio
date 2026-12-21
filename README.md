@@ -73,7 +73,7 @@ recommendations through similarity-based ranking.
 ### TrueHire — Skills-First Career Development Platform
 
 **Project Status:** In Development | v0.1 (Practice Assessment MVP)  
-**Initial Version:** December 21, 2025
+**Initial Version:** December 21, 2026
 
 #### Project Overview
 
@@ -118,6 +118,51 @@ practice and personalized learning recommendations.
 - Employer profiles and job application workflows
 
 The current practice scores are for learning, not hiring decisions or proof of job readiness.
+
+---
+
+### Machine Failure Prediction — Predictive Maintenance
+
+**Project Status:** Completed | Educational ML Project  
+**Date:** December 21, 2026
+
+#### Project Overview
+
+An end-to-end supervised machine learning study that uses industrial operating
+measurements to classify records associated with machine failure. The project uses
+the synthetic AI4I 2020 Predictive Maintenance dataset (10,000 records) to explore
+class imbalance, model evaluation and interpretation.
+
+#### Key Features
+
+- Exploratory data analysis and visualizations
+- Leakage-safe preprocessing and a stratified train/test split
+- Five-fold cross-validation and comparison of Logistic Regression, Decision Tree and Random Forest with a majority-class baseline
+- Confusion matrix, precision-recall analysis and permutation importance
+- Reproducible Jupyter Notebook with executed cells, dataset and evaluation results
+
+#### Results
+
+Random Forest was selected by training cross-validation F1 and achieved 97.95%
+accuracy and 0.667 F1 on the held-out test set. It detected 41 of 68 failure
+records, illustrating why recall and precision matter alongside accuracy.
+This is an educational model trained on synthetic data, not a production
+maintenance or safety system.
+
+#### Technologies Used
+
+- Python, Pandas and NumPy
+- Scikit-learn
+- Matplotlib and Seaborn
+- JupyterLab and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Machine_Failure_Prediction)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/Machine_Failure_Prediction/blob/main/Machine_Failure_Prediction.ipynb)
+
+*Runs locally; no website deployment required.*
 
 ---
 
