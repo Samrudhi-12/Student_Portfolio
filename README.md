@@ -206,6 +206,48 @@ These are exploratory patterns, not validated marketing outcomes.
 
 ---
 
+### Client Intelligence & Workflow Automation — Internship Demo
+
+**Project Status:** Local Demo | Internship-Inspired Independent Prototype
+
+#### Project Overview
+
+This independent CRM demonstration is inspired by my internship and Technical
+Associate experience at LiftUp Technologies. It explores how a service-oriented
+business can organize client relationships, manage opportunities and automate
+routine follow-ups using a relational data model and transparent business rules.
+
+This is a separate portfolio demonstration using original code and fictional
+client records, not LiftUp Technologies' official software or internal project.
+No employer-owned source code or confidential client information is included.
+
+#### Key Features
+
+- Client and contact management with a relational SQLite database
+- Kanban pipeline with validated opportunity lifecycle transitions
+- Rule-based follow-up generation and task dependency enforcement
+- Dashboard for pipeline value, client records and pending or overdue tasks
+- Activity history, database schema and entity-relationship documentation
+- FastAPI REST endpoints and seven passing backend integration tests
+
+#### Technologies Used
+
+- Python and FastAPI
+- SQLite and SQL
+- HTML, CSS and JavaScript
+- REST APIs, relational database design and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Client_Intelligence_Workflow_Automation)
+
+📄 [Relational Data Model](https://github.com/Samrudhi-12/Client_Intelligence_Workflow_Automation/blob/main/docs/data-model.md)
+
+*Local demonstration only; not a production system or a deployed application.
+Workflow automation is rule-based, not AI-generated.*
+
+---
+
 ## 📌 Areas of Interest
 
 - Artificial Intelligence and Machine Learning
