@@ -16,8 +16,7 @@ user-centric technology solutions that create meaningful impact.
 
 ### AI Tool Finder
 
-**Project Status:** Live | Beta  
-**Launch Date:** December 20, 2026
+**Project Status:** Live | Beta
 
 #### Project Overview
 
@@ -72,8 +71,7 @@ recommendations through similarity-based ranking.
 
 ### TrueHire — Skills-First Career Development Platform
 
-**Project Status:** In Development | v0.1 (Practice Assessment MVP)  
-**Initial Version:** December 21, 2025
+**Project Status:** In Development | v0.1 (Practice Assessment MVP)
 
 #### Project Overview
 
@@ -123,8 +121,7 @@ The current practice scores are for learning, not hiring decisions or proof of j
 
 ### Machine Failure Prediction — Predictive Maintenance
 
-**Project Status:** Completed | Educational ML Project  
-**Date:** December 21, 2026
+**Project Status:** Completed | Educational ML Project
 
 #### Project Overview
 
@@ -168,8 +165,7 @@ maintenance or safety system.
 
 ### Customer Segmentation — Unsupervised Machine Learning
 
-**Project Status:** Completed | Educational ML Project  
-**Date:** December 22, 2026
+**Project Status:** Completed | Educational ML Project
 
 #### Project Overview
 
