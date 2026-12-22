@@ -73,7 +73,7 @@ recommendations through similarity-based ranking.
 ### TrueHire — Skills-First Career Development Platform
 
 **Project Status:** In Development | v0.1 (Practice Assessment MVP)  
-**Initial Version:** December 21, 2026
+**Initial Version:** December 21, 2025
 
 #### Project Overview
 
