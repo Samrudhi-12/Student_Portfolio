@@ -16,7 +16,8 @@ user-centric technology solutions that create meaningful impact.
 
 ### AI Tool Finder
 
-**Project Status:** Live | Beta
+**Project Status:** Live | Beta  
+**Launch Date:** December 20, 2026
 
 #### Project Overview
 
