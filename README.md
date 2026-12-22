@@ -166,6 +166,49 @@ maintenance or safety system.
 
 ---
 
+### Customer Segmentation — Unsupervised Machine Learning
+
+**Project Status:** Completed | Educational ML Project  
+**Date:** December 22, 2026
+
+#### Project Overview
+
+An end-to-end business analytics study using the UCI Wholesale Customers dataset
+to identify spending patterns across 440 customers. The project compares clustering
+algorithms and translates segment profiles into testable business recommendations.
+
+#### Key Features
+
+- Exploratory analysis, log transformation and feature standardization
+- K-Means and Ward hierarchical clustering across 2–8 clusters
+- Silhouette, Davies–Bouldin and elbow diagnostics
+- Dendrograms, PCA visualization and resampling-based cluster stability
+- Interpretable spending profiles and proposed category-focused business experiments
+
+#### Results
+
+K-Means with two clusters achieved the highest evaluated silhouette score (0.290).
+The selected groups contain 252 and 188 customers. Median resampling adjusted Rand
+index was 0.973, while the modest silhouette shows that the groups overlap.
+These are exploratory patterns, not validated marketing outcomes.
+
+#### Technologies Used
+
+- Python, Pandas and NumPy
+- Scikit-learn, SciPy
+- Matplotlib and Seaborn
+- JupyterLab and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/CustomerSegmentation)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/CustomerSegmentation/blob/main/Customer_Segmentation.ipynb)
+
+*Runs locally; no website deployment required.*
+
+---
+
 ## 📌 Areas of Interest
 
 - Artificial Intelligence and Machine Learning
