@@ -248,6 +248,86 @@ Workflow automation is rule-based, not AI-generated.*
 
 ---
 
+### Customer Support Ticket Classification — NLP
+
+**Project Status:** Completed | Educational NLP Project
+
+#### Project Overview
+
+A supervised natural language processing project that classifies fictional
+customer support messages into five business categories: payments, delivery,
+refunds and returns, technical issues, and account support. The study uses
+225 synthetic English messages across 75 issue families in an Indian
+e-commerce context.
+
+#### Key Features
+
+- Word and character TF-IDF feature extraction
+- Group-aware train/test split and four-fold cross-validation
+- Comparison of a majority-class baseline, Naive Bayes and Logistic Regression
+- Confusion matrix, error analysis and an illustrative manual review threshold
+- Executed Jupyter Notebook, command-line classifier and four automated tests
+
+#### Results
+
+Logistic Regression achieved 95.56% accuracy (43 of 45) and 0.955 macro F1
+on the held-out synthetic benchmark. These results are educational and do
+not establish accuracy on real customer messages.
+
+#### Technologies Used
+
+- Python, Pandas and Scikit-learn
+- Natural Language Processing and TF-IDF
+- Matplotlib, JupyterLab and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Customer_Support_Ticket_Classification)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/Customer_Support_Ticket_Classification/blob/main/Customer_Support_Ticket_Classification.ipynb)
+
+*Runs locally; no website deployment required.*
+
+---
+
+### Intelligent Resume Parser & Skill Extraction — Internship Demo
+
+**Project Status:** Local Demo | Internship-Inspired Independent Prototype
+
+#### Project Overview
+
+This independent portfolio demonstration is inspired by my internship and
+Technical Associate experience at LiftUp Technologies. It explores how NLP
+and document processing can convert resumes into structured information
+for human review.
+
+The project uses original code and fictional Indian resume samples. It is
+not LiftUp Technologies' official software or an internal implementation,
+and contains no employer-owned code or confidential data.
+
+#### Key Features
+
+- Text-based PDF, DOCX, TXT and pasted-text processing
+- Rule-based matching of 54 canonical skills and their aliases
+- Extraction of explicitly labelled education, experience, projects and certifications
+- Matched skill evidence and contextual review flags
+- Local browser interface, downloadable JSON and nine passing automated test groups
+
+#### Technologies Used
+
+- Python, FastAPI, pypdf and python-docx
+- Rule-based NLP, regular expressions and document processing
+- HTML, CSS, JavaScript and GitHub
+
+#### Project Link
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Intelligent_Resume_Parser)
+
+*Local demonstration only. Skill matching is rule-based and does not assess
+proficiency, rank candidates or make hiring decisions.*
+
+---
+
 ## 📌 Areas of Interest
 
 - Artificial Intelligence and Machine Learning
