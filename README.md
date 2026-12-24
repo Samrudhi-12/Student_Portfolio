@@ -373,6 +373,51 @@ independent confirmation. This is not a production OCR system.
 
 ---
 
+### AI Pathfinding & Autonomous Navigation — Classical AI
+
+**Project Status:** Completed | Educational AI Planning Project
+
+#### Project Overview
+
+A graph-search simulation of a fictional warehouse robot navigating a
+two-dimensional grid with obstacles and weighted movement costs. It explores
+the difference between shortest-distance and minimum-cost routes through
+four search algorithms implemented from scratch.
+
+#### Key Features
+
+- Breadth-First Search, Dijkstra, Greedy Best-First Search and A* with a Manhattan-distance heuristic
+- Weighted terrain, obstacle handling and unreachable-goal detection
+- Visual comparison of routes and explored states
+- Reproducible benchmark across 22 designed and randomly generated layouts
+- Path cost, steps, state expansions and median execution-time comparison
+- Executed Jupyter Notebook, configurable layouts, command-line demo and eight passing automated test groups
+
+#### Results
+
+All four algorithms found routes on the 18 reachable maps and identified
+the four unreachable maps. A* and Dijkstra achieved minimum weighted cost
+on all 18 reachable maps; A* expanded fewer nodes than Dijkstra on all of
+those maps in this benchmark. On the weighted shortcut example, BFS found
+an eight-step route costing 57 units while A* found a ten-step route
+costing only 10 units. Results are specific to the fictional layouts.
+
+#### Technologies Used
+
+- Python, NumPy and Pandas
+- Graph algorithms, queues, priority queues and heuristic search
+- Matplotlib, JupyterLab and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/AI_Pathfinding_Autonomous_Navigation)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/AI_Pathfinding_Autonomous_Navigation/blob/main/AI_Pathfinding_Autonomous_Navigation.ipynb)
+
+*Local educational grid simulation; not a trained ML model, real robot controller or production navigation system.*
+
+---
+
 ## 📌 Areas of Interest
 
 - Artificial Intelligence and Machine Learning
