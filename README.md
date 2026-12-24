@@ -328,6 +328,51 @@ proficiency, rank candidates or make hiring decisions.*
 
 ---
 
+### Handwritten Digit Recognition — Computer Vision
+
+**Project Status:** Completed | Educational Computer Vision Project
+
+#### Project Overview
+
+A comparative image classification study using the built-in Optical Recognition
+of Handwritten Digits dataset. The project uses 1,797 labelled 8×8 grayscale
+images to classify digits 0–9 and investigate how image noise and translation
+affect model performance.
+
+#### Key Features
+
+- Image normalization and flattening into 64 pixel features
+- Stratified train, validation and held-out test splits
+- Comparison of a majority baseline, Logistic Regression, RBF SVM and a two-hidden-layer neural network (MLP)
+- Neural-network learning curves, per-class metrics, confusion matrix and error analysis
+- Exploratory data augmentation and robustness evaluation
+- Executed Jupyter Notebook, command-line demonstration and seven passing automated tests
+
+#### Results
+
+RBF SVM was selected by validation macro F1 and achieved 99.44% accuracy
+(358 of 360) on the original held-out images. An exploratory translation
+augmentation experiment improved accuracy on right-shifted images from
+53.61% to 99.72%. These scores apply to the small preprocessed dataset;
+the augmentation comparison reuses the held-out images and requires
+independent confirmation. This is not a production OCR system.
+
+#### Technologies Used
+
+- Python, Pandas and NumPy
+- Scikit-learn, Support Vector Machines and feedforward neural networks
+- Matplotlib, JupyterLab and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Handwritten_Digit_Recognition)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/Handwritten_Digit_Recognition/blob/main/Handwritten_Digit_Recognition.ipynb)
+
+*Runs locally; no website deployment required. The neural network is an MLP, not a CNN.*
+
+---
+
 ## 📌 Areas of Interest
 
 - Artificial Intelligence and Machine Learning
