@@ -418,6 +418,97 @@ costing only 10 units. Results are specific to the fictional layouts.
 
 ---
 
+### Indian Air Quality Forecasting — Time-Series Machine Learning
+
+**Project Status:** Local Interactive Research Prototype
+
+#### Project Overview
+
+A reproducible one-day-ahead AQI forecasting study using 10,859 historical
+city-day records across Ahmedabad, Bengaluru, Chennai, Delhi, Kolkata and
+Mumbai. The local explorer lets users compare historical predictions against
+observed AQI or enter seven preceding daily readings for an experimental scenario.
+
+#### Key Features
+
+- Calendar-aligned lag and rolling-statistic feature engineering
+- Chronological training, validation and held-out testing
+- Ridge Regression and Random Forest compared with a persistence baseline
+- Local FastAPI interface with city/date selection and user-defined AQI inputs
+- Per-city evaluation, executed Jupyter Notebook and ten passing automated tests
+
+#### Results
+
+Random Forest was selected on validation city-macro MAE. On the historical
+held-out period, it achieved MAE 26.46 compared with 25.87 for the previous-day
+baseline, while improving RMSE (61.71 versus 64.65). The study does not establish
+that the more complex model is better for typical forecast error. Historical
+scenario estimates are not validated live air-quality forecasts or health advice.
+
+#### Technologies Used
+
+- Python, Pandas, NumPy and Scikit-learn
+- Matplotlib, JupyterLab, FastAPI, HTML, CSS and JavaScript
+- Time-series forecasting, feature engineering and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Indian_Air_Quality_Forecasting)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/Indian_Air_Quality_Forecasting/blob/main/Indian_Air_Quality_Forecasting.ipynb)
+
+*Local interactive research prototype. Backend and input validation tested;
+browser interface requires local verification.*
+
+---
+
+### Human Activity Recognition — Sensor-Based Machine Learning
+
+**Project Status:** Local Interactive Machine Learning Prototype
+
+#### Project Overview
+
+A smartphone accelerometer classification project using a compact subset of
+the real UCI HAPT dataset. It recognizes six activities using 28 statistical
+features extracted from 2,748 sensor windows across 30 anonymized participants.
+Users can load the bundled example or upload compatible sensor CSV recordings
+and export an estimated activity timeline.
+
+#### Key Features
+
+- Three-axis acceleration processing and 128-sample, non-overlapping windows
+- Participant-separated development and held-out sets; five-fold GroupKFold
+- Logistic Regression, Random Forest, RBF SVM and majority baseline comparison
+- Interactive CSV analysis, activity summaries and downloadable timelines
+- Confusion matrix, per-class and per-participant metrics, executed Jupyter
+  Notebook and ten passing automated tests
+
+#### Results
+
+Logistic Regression was selected by grouped validation macro F1 and achieved
+90.10% accuracy and 0.9001 macro F1 across 788 held-out windows from nine
+participants. The local backend correctly processed genuine example recordings
+of standing, walking and lying. The model is evaluated within a controlled
+dataset; generalization to other devices, placements or settings is unverified.
+
+#### Technologies Used
+
+- Python, NumPy, Pandas and Scikit-learn
+- Sensor feature engineering and supervised classification
+- FastAPI, HTML, CSS, JavaScript, Matplotlib and JupyterLab
+- Git and GitHub
+
+#### Project Links
+
+💻 [GitHub Repository](https://github.com/Samrudhi-12/Human_Activity_Recognition)
+
+📓 [Executed Jupyter Notebook](https://github.com/Samrudhi-12/Human_Activity_Recognition/blob/main/Human_Activity_Recognition.ipynb)
+
+*Local prototype. Backend and file validation tested; browser interface requires
+local verification. Not a medical, fitness or fall-detection system.*
+
+---
+
 ## 📌 Areas of Interest
 
 - Artificial Intelligence and Machine Learning
